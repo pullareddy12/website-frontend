@@ -1,4 +1,4 @@
-/*
+
 import React, { useMemo, useState, useRef, useEffect } from "react";
 import { NavLink } from "react-router-dom";
 import "../css/hackathon.css";
@@ -494,24 +494,6 @@ try {
           </div>
         </div>
       )}
-    </div>
-  );
-}
-*/
-
-export default function Hackathon() {
-  return (
-    <div
-      style={{
-        minHeight: "100vh",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        fontSize: "32px",
-        fontWeight: "bold",
-      }}
-    >
-      Coming Soon
     </div>
   );
 }

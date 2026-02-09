@@ -15,7 +15,6 @@ import FacebookRedirect from "../pages/FacebookRedirect";
 import Cpus from "../pages/Cpus.jsx";
 import Hackathon from "../pages/Hackathon.jsx";
 
-
 function Approutes(){
     return (
         <Routes>
@@ -33,7 +32,7 @@ function Approutes(){
             <Route path="/facebook" element={<FacebookRedirect />} />
             <Route path="/cpus" element={<Cpus/>} />
             <Route path="/hackathon" element={<Hackathon />} />
-        </Routes>
+    </Routes>
     );
 
 }
